@@ -1,0 +1,17 @@
+body {
+  min-height: 100vh;
+  background-image: url(./assets/bg-image.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#page {
+    box-sizing: border-box;
+    width: 800px;
+    padding: 24px;
+    background-color: #F0E8C2;
+    border-radius: 24px;
+    margin: 48px auto;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
