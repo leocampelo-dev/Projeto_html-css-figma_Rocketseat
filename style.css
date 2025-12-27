@@ -1,3 +1,8 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
 :root {
   font-family: "Alice", serif;
   line-height: 150%;
@@ -12,16 +17,35 @@ body {
   background-position: center;
 }
 
+main {
+  padding: 24px;
+}
+
+section + section {
+  margin-top: 24px;
+}
+
+#about p + p {
+  margin-top: 12px;
+}
+
 h1 {
   line-height: 140%;
   color: #291B1A;
   font-size: 40px;
+  margin-bottom: 4px;
 }
 
 h2 {
   line-height: 140%;
   color: #291B1A;
   font-size: 24px;
+  font-weight: 300;
+}
+
+section#ingredientes ul {
+  list-style: inside;
+  margin-top: 12px;
 }
 
 #page {
